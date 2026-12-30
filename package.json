@@ -1,0 +1,20 @@
+{
+  "name": "crazyfootball-downloads",
+  "private": false,
+  "version": "2.0.0",
+  "type": "module",
+  "scripts": {
+    "build": "echo Using prebuilt dist/",
+    "lint": "echo skip",
+    "mobile:build": "node scripts/build-mobile.mjs"
+  },
+  "dependencies": {
+    "@capacitor/android": "^8.6.2",
+    "@capacitor/cli": "^8.6.2",
+    "@capacitor/core": "^8.6.2",
+    "@capacitor/ios": "^8.6.2"
+  },
+  "devDependencies": {
+    "typescript": "^7.0.2"
+  }
+}
